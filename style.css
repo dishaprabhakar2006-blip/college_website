@@ -1,0 +1,57 @@
+body {
+    font-family: Arial;
+    padding-top: 80px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* LOGO */
+.logo {
+    height: 45px;
+}
+
+/* HERO WOW */
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url('images/hero.jpg') center/cover;
+    background-attachment: fixed;
+}
+
+/* IMAGES */
+section img {
+    max-height: 200px;
+    width: 70%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* OFFER BOX */
+.offer-box {
+    padding: 30px;
+    background: white;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.offer-box:hover {
+    background: #0b3d91;
+    color: white;
+    transform: scale(1.05);
+}
+
+/* DETAIL CARD */
+.detail-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+/* SEARCH */
+#searchBox {
+    max-width: 400px;
+    margin: auto;
+}
